@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screen reader",
+    "description": "Lets the agent read the current Windows desktop as text. It captures the whole desktop or a window matched by its title, runs the built-in Windows OCR engine locally, and returns recognized lines with optional screen coordinates plus the screenshot path. Every run is local: no network requests and no model or OCR API calls, so there is no per-run API spend; only the returned text counts as conversation tokens. Requires an unlocked Windows desktop and an installed Windows OCR language. OCR extracts text only and does not describe pictures, layout, or charts; the agent can use an image-capable model on the saved screenshot path for that. Tools: screen_read and screen_windows."
+  }
+}

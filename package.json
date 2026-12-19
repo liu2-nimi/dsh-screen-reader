@@ -1,0 +1,28 @@
+{
+  "name": "dsh-screen-reader",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local screen reading for DSH agents: captures the Windows desktop or a window and returns Windows OCR text with optional line coordinates. No network and no model calls per run.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "screen.cs",
+    "build.ps1",
+    "screen.ps1",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

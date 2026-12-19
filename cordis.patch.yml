@@ -1,0 +1,5 @@
+# dsh-screen-reader: adds the local screen reading tools (screen_read, screen_windows).
+- insert:
+    - id: screen-reader
+      name: dsh-screen-reader
+      config: {}

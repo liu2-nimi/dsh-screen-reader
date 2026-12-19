@@ -1,0 +1,5 @@
+node_modules/
+screen.exe
+*.log
+.DS_Store
+Thumbs.db
